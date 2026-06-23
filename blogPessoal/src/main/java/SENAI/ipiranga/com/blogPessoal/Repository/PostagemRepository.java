@@ -9,5 +9,5 @@ import SENAI.ipiranga.com.blogPessoal.Model.Postagem;
 
 @Repository
 public interface PostagemRepository extends JpaRepository<Postagem, Long> {
-	public List<Postagem> findByTituloConatiningIgnoreCase(String Titulo);
+	public List<Postagem> findByTituloContainingIgnoreCase(String Titulo);
 }
